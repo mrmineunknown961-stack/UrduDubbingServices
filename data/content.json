@@ -1,0 +1,68 @@
+{
+  "settings": {
+    "site_title": "Urdu Dubbing Excellence | ہماری آواز، آپ کی پہچان",
+    "meta_description": "Premier Urdu dubbing services for advertisements, dramas, and films from any source language.",
+    "logo_text": "Urdu Dubbing",
+    "logo_urdu": "اردو ڈبنگ سروسز"
+  },
+  "hero": {
+    "badge": "Any Language to Urdu • کسی بھی زبان سے اردو میں",
+    "heading": "Where Global Stories Find Their Urdu Soul.",
+    "highlight_text": "Urdu Soul.",
+    "description": "Transforming content from any language into sophisticated, culturally resonant Urdu. We don't just translate; we transcreate for advertisements, dramas, and cinematic films.",
+    "cta_primary": "Order Now",
+    "cta_secondary": "Our Process"
+  },
+  "services": [
+    {
+      "id": "ads",
+      "title": "Commercials & Ads",
+      "icon": "megaphone",
+      "tagline": "High-Impact Voiceover",
+      "description": "From 15-second digital spots to national TV campaigns. We focus on brand identity and persuasive tonality.",
+      "idealFor": "FMCG, Tech Brands, Luxury Services"
+    },
+    {
+      "id": "dramas",
+      "title": "TV Dramas & Series",
+      "icon": "tv",
+      "tagline": "Emotional Continuity",
+      "description": "Complete localization including character-specific casting, ADR synchronization, and localized background atmospheres.",
+      "idealFor": "International Series, Turkish Dramas"
+    },
+    {
+      "id": "films",
+      "title": "Cinematic Films",
+      "icon": "clapperboard",
+      "tagline": "The Big Screen Experience",
+      "description": "High-fidelity dubbing for theatrical releases. We maintain the original sound mix while delivering studio-grade Urdu vocals.",
+      "idealFor": "Feature Films, Animation"
+    }
+  ],
+  "protocol": [
+    {
+      "shortTitle": "Transcription",
+      "title": "Analytical Decoding",
+      "description": "We analyze the source text to identify cultural references, idioms, and emotional beats.",
+      "insight": "Translation says what they said; Transcreation says what they felt."
+    },
+    {
+      "shortTitle": "Casting",
+      "title": "The Perfect Match",
+      "description": "Our database of 500+ voice artists ensures the Urdu voice matches the original persona.",
+      "insight": "The right voice is 50% of the character's soul."
+    },
+    {
+      "shortTitle": "ADR Session",
+      "title": "Precision Sync",
+      "description": "State-of-the-art ADR studios where timing and lip-sync are perfected to the millisecond.",
+      "insight": "When sync is invisible, the magic is real."
+    },
+    {
+      "shortTitle": "Sound Mix",
+      "title": "Sonic Integration",
+      "description": "Integrating Urdu vocals into original M&E tracks for a seamless experience.",
+      "insight": "The dub should feel like the original audio."
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="site-title">Urdu Dubbing Excellence | ہماری آواز، آپ کی پہچان</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-[#FAFAFA] text-[#1A1A1A] antialiased selection:bg-[#D4AF37] selection:text-white">
+
+    <!-- Subtle texture overlay -->
+    <div class="fixed inset-0 pointer-events-none z-50 opacity-[0.4] bg-[url('https://www.transparenttextures.com/patterns/cream-paper.png')]"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-40 border-b border-black/[0.03] backdrop-blur-xl bg-white/70">
+        <div class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <div class="w-11 h-11 border border-[#D4AF37] rounded-full flex items-center justify-center">
+                    <i data-lucide="mic-2" class="w-5 h-5 text-[#D4AF37]"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-bold tracking-tighter text-xl uppercase leading-none" id="nav-logo-main">Urdu <span class="text-[#D4AF37]">Dubbing</span></span>
+                    <span class="urdu-text text-[10px] text-[#1A1A1A]/50 -mt-1" id="nav-logo-urdu">اردو ڈبنگ سروسز</span>
+                </div>
+            </div>
+            <div class="hidden md:flex gap-10 text-[11px] font-bold uppercase tracking-[0.2em] text-[#1A1A1A]/60">
+                <a href="#services" class="hover:text-[#D4AF37] transition-colors">Services</a>
+                <a href="#protocol" class="hover:text-[#D4AF37] transition-colors">Process</a>
+                <a href="#order-portal" class="hover:text-[#D4AF37] transition-colors">Direct Order</a>
+            </div>
+            <button onclick="document.getElementById('order-portal').scrollIntoView({behavior: 'smooth'})" class="border border-[#1A1A1A] hover:bg-[#1A1A1A] hover:text-white text-[#1A1A1A] px-8 py-3 rounded-full text-[10px] font-bold tracking-[0.1em] transition-all uppercase">
+                Order Now
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden pt-24 bg-white">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-b from-white via-white/40 to-[#FAFAFA] z-10"></div>
+            <!-- High-key light elegant visual -->
+            <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&q=80&w=2000" class="w-full h-full object-cover opacity-10 grayscale brightness-125" alt="Studio Background">
+        </div>
+
+        <div class="relative z-20 max-w-5xl mx-auto px-6 text-center">
+            <div id="hero-badge" class="inline-block px-5 py-2 rounded-full border border-[#D4AF37]/20 bg-[#D4AF37]/5 text-[#D4AF37] text-[10px] font-bold uppercase tracking-[0.3em] mb-10">
+                <!-- Content from JSON -->
+            </div>
+            <h1 class="text-6xl md:text-8xl font-light mb-8 tracking-tight leading-[1.05]" id="hero-heading">
+                <!-- Content from JSON -->
+            </h1>
+            <p class="text-lg md:text-xl text-[#1A1A1A]/60 max-w-2xl mx-auto mb-12 leading-relaxed font-light" id="hero-desc">
+                <!-- Content from JSON -->
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <button onclick="document.getElementById('order-portal').scrollIntoView({behavior: 'smooth'})" class="px-10 py-5 bg-[#D4AF37] text-white font-bold rounded-full hover:bg-[#1A1A1A] transition-all flex items-center justify-center gap-3 text-sm uppercase tracking-widest shadow-xl shadow-gold/10" id="hero-cta-1">
+                    Order Now <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </button>
+                <button onclick="document.getElementById('protocol').scrollIntoView({behavior: 'smooth'})" class="px-10 py-5 bg-transparent border border-black/10 text-[#1A1A1A] font-bold rounded-full hover:border-[#1A1A1A] transition-all text-sm uppercase tracking-widest" id="hero-cta-2">
+                    Our Process
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Verticals -->
+    <section id="services" class="py-48 bg-[#FAFAFA]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-24">
+                <h2 class="text-[10px] font-bold text-[#D4AF37] tracking-[0.4em] uppercase mb-6">Our Services | <span class="urdu-text text-base">ہماری خدمات</span></h2>
+                <h3 class="text-4xl md:text-5xl font-light tracking-tight">Specialized Expertise</h3>
+            </div>
+            <div class="grid md:grid-cols-3 gap-12" id="services-grid"></div>
+        </div>
+    </section>
+
+    <!-- Quality Protocol -->
+    <section id="protocol" class="py-48 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-24">
+                <div class="md:w-1/3">
+                    <h2 class="text-[10px] font-bold text-[#D4AF37] tracking-[0.4em] uppercase mb-6">Protocol | <span class="urdu-text text-base">معیار کا پروٹوکول</span></h2>
+                    <h3 class="text-4xl font-light mb-10 tracking-tight">The Journey of Voice.</h3>
+                    <p class="text-[#1A1A1A]/50 mb-12 text-lg font-light leading-relaxed">A rigorous transcreation process designed for cinematic perfection from any source language to Urdu.</p>
+                    <div class="space-y-6" id="protocol-nav"></div>
+                </div>
+                <div class="md:w-2/3" id="protocol-content"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Direct Order Portal -->
+    <section id="order-portal" class="py-48 bg-[#FAFAFA] border-t border-black/[0.03]">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-[10px] font-bold text-[#D4AF37] tracking-[0.4em] uppercase mb-6">Order Portal | <span class="urdu-text text-base">براہ راست آرڈر پورٹل</span></h2>
+                <h3 class="text-4xl md:text-6xl font-light tracking-tighter">Initiate Your Project.</h3>
+            </div>
+
+            <form id="order-form" class="grid grid-cols-1 md:grid-cols-2 gap-10 bg-white p-10 md:p-20 rounded-[1.5rem] border border-black/[0.05] shadow-2xl shadow-black/[0.02]">
+                <!-- Column 1 -->
+                <div class="space-y-8">
+                    <div class="group">
+                        <label class="block text-[10px] font-bold uppercase tracking-[0.2em] text-[#1A1A1A]/40 mb-4">Project Type</label>
+                        <select name="type" required class="contact-input appearance-none bg-[#FAFAFA]">
+                            <option value="" disabled selected>Select Category</option>
+                            <option value="advertisement">Advertisement & Digital Ad</option>
+                            <option value="drama">TV Drama / Web Series</option>
+                            <option value="film">Feature Film / Cinema</option>
+                            <option value="other">Other Localization</option>
+                        </select>
+                    </div>
+                    <div class="group">
+                        <label class="block text-[10px] font-bold uppercase tracking-[0.2em] text-[#1A1A1A]/40 mb-4">Source Language</label>
+                        <input type="text" name="source_lang" placeholder="e.g. English, Turkish, Korean" required class="contact-input bg-[#FAFAFA]">
+                    </div>
+                    <div class="group">
+                        <label class="block text-[10px] font-bold uppercase tracking-[0.2em] text-[#1A1A1A]/40 mb-4">Estimated Duration</label>
+                        <input type="text" name="duration" placeholder="e.g. 30 Seconds / 45 Minutes" required class="contact-input bg-[#FAFAFA]">
+                    </div>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="space-y-8">
+                    <div class="group">
+                        <label class="block text-[10px] font-bold uppercase tracking-[0.2em] text-[#1A1A1A]/40 mb-4">Script / Reference Link</label>
+                        <input type="url" name="link" placeholder="Paste Cloud Link (Drive/Dropbox)" class="contact-input bg-[#FAFAFA]">
+                    </div>
+                    <div class="group">
+                        <label class="block text-[10px] font-bold uppercase tracking-[0.2em] text-[#1A1A1A]/40 mb-4">Your Details</label>
+                        <div class="grid grid-cols-1 gap-4">
+                            <input type="text" name="name" placeholder="Contact Name" required class="contact-input bg-[#FAFAFA]">
+                            <input type="email" name="email" placeholder="Email Address" required class="contact-input bg-[#FAFAFA]">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Full Width -->
+                <div class="md:col-span-2">
+                    <label class="block text-[10px] font-bold uppercase tracking-[0.2em] text-[#1A1A1A]/40 mb-4">Specific Instructions</label>
+                    <textarea name="notes" rows="4" placeholder="Mention character tones, specific accents, or deadline..." class="contact-input bg-[#FAFAFA]"></textarea>
+                </div>
+
+                <div class="md:col-span-2 pt-8">
+                    <button type="submit" class="premium-btn group">
+                        <span class="relative z-10 flex items-center justify-center gap-4">
+                            CONFIRM PRODUCTION REQUEST <i data-lucide="arrow-right-circle" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                        </span>
+                    </button>
+                    <p class="text-center text-[9px] text-[#1A1A1A]/30 uppercase tracking-[0.3em] mt-8">
+                        Our studio manager will reach out within 4 business hours.
+                    </p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-24 border-t border-black/[0.03] bg-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="flex flex-col items-center gap-8">
+                <div class="flex items-center gap-4">
+                    <div class="w-10 h-10 border border-[#D4AF37] rounded-full flex items-center justify-center">
+                        <i data-lucide="mic-2" class="w-4 h-4 text-[#D4AF37]"></i>
+                    </div>
+                    <span class="font-bold tracking-tighter text-xl uppercase">Urdu <span class="text-[#D4AF37]">Dubbing</span></span>
+                </div>
+                <p class="text-[#1A1A1A]/40 text-sm max-w-md leading-relaxed font-light">The premier choice for global media localization. Dedicated to the craft of Urdu storytelling.</p>
+                <div class="flex gap-8 mt-4">
+                    <a href="#" class="text-[#1A1A1A]/30 hover:text-[#D4AF37] transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                    <a href="#" class="text-[#1A1A1A]/30 hover:text-[#D4AF37] transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="#" class="text-[#1A1A1A]/30 hover:text-[#D4AF37] transition-colors"><i data-lucide="mail" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+            <div class="mt-24 pt-10 border-t border-black/[0.03] text-[9px] text-[#1A1A1A]/20 uppercase tracking-[0.4em]">
+                © 2026 Urdu Dubbing Excellence. Crafted for Global Media.
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

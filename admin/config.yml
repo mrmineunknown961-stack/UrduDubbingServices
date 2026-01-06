@@ -1,0 +1,49 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "content"
+    label: "Website Content"
+    files:
+      - file: "data/content.json"
+        label: "Home Page Data"
+        name: "home_page"
+        fields:
+          - label: "Global Settings"
+            name: "settings"
+            widget: "object"
+            fields:
+              - {label: "Site Title", name: "site_title", widget: "string"}
+              - {label: "Meta Description", name: "meta_description", widget: "text"}
+              - {label: "Logo Text", name: "logo_text", widget: "string"}
+          - label: "Hero Section"
+            name: "hero"
+            widget: "object"
+            fields:
+              - {label: "Badge Text", name: "badge", widget: "string"}
+              - {label: "Main Heading", name: "heading", widget: "string"}
+              - {label: "Highlight Text", name: "highlight_text", widget: "string"}
+              - {label: "Subheading/Description", name: "description", widget: "text"}
+              - {label: "Primary CTA", name: "cta_primary", widget: "string"}
+              - {label: "Secondary CTA", name: "cta_secondary", widget: "string"}
+          - label: "Services"
+            name: "services"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Icon (Lucide ID)", name: "icon", widget: "string"}
+              - {label: "Tagline", name: "tagline", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Ideal For", name: "idealFor", widget: "string"}
+          - label: "Quality Protocol"
+            name: "protocol"
+            widget: "list"
+            fields:
+              - {label: "Short Title", name: "shortTitle", widget: "string"}
+              - {label: "Full Title", name: "title", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Insight Quote", name: "insight", widget: "string"}
